@@ -66,52 +66,52 @@ The global inventory optimization and demand forecasting software market is esti
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Odoo (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 open-source ERP and inventory suite with automated replenishment rules, reorder points, multi-warehouse routing, and OCA demand-estimation modules.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   GPL-3.0 full-featured ERP and warehouse management system supporting automated reorder levels, MRP, BOMs, and supplier lead-time tracking.
 
-- **[Google TimesFM (`google-research/timesfm`)](https://github.com/google-research/timesfm)** [![GitHub stars](https://img.shields.io/github/stars/google-research/timesfm?style=social&color=white)](https://github.com/google-research/timesfm/stargazers)  
+- **[Google TimesFM (`google-research/timesfm`)](https://github.com/google-research/timesfm)** [![GitHub_Stars](https://img.shields.io/github/stars/google-research/timesfm?style=social&color=white)](https://github.com/google-research/timesfm/stargazers)  
   Apache-2.0 pretrained decoder-only time-series foundation model engineered by Google Research for zero-shot retail, supply-chain, and industrial demand forecasting.
 
-- **[Meta Prophet (`facebook/prophet`)](https://github.com/facebook/prophet)** [![GitHub stars](https://img.shields.io/github/stars/facebook/prophet?style=social&color=white)](https://github.com/facebook/prophet/stargazers)  
+- **[Meta Prophet (`facebook/prophet`)](https://github.com/facebook/prophet)** [![GitHub_Stars](https://img.shields.io/github/stars/facebook/prophet?style=social&color=white)](https://github.com/facebook/prophet/stargazers)  
   MIT-licensed additive time-series forecasting procedure handling strong daily/weekly/yearly seasonality, holiday spikes, and missing historical sales data out of the box.
 
-- **[Google OR-Tools (`google/or-tools`)](https://github.com/google/or-tools)** [![GitHub stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
+- **[Google OR-Tools (`google/or-tools`)](https://github.com/google/or-tools)** [![GitHub_Stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
   Apache-2.0 combinatorial optimization suite solving constrained multi-warehouse inventory allocation, supplier order splitting, and vehicle routing problems.
 
-- **[sktime (`sktime/sktime`)](https://github.com/sktime/sktime)** [![GitHub stars](https://img.shields.io/github/stars/sktime/sktime?style=social&color=white)](https://github.com/sktime/sktime/stargazers)  
+- **[sktime (`sktime/sktime`)](https://github.com/sktime/sktime)** [![GitHub_Stars](https://img.shields.io/github/stars/sktime/sktime?style=social&color=white)](https://github.com/sktime/sktime/stargazers)  
   BSD-3-Clause scikit-learn-compatible Python framework for hierarchical time-series reconciliation, demand forecasting pipelines, and automated model selection.
 
-- **[Darts (`unit8co/darts`)](https://github.com/unit8co/darts)** [![GitHub stars](https://img.shields.io/github/stars/unit8co/darts?style=social&color=white)](https://github.com/unit8co/darts/stargazers)  
+- **[Darts (`unit8co/darts`)](https://github.com/unit8co/darts)** [![GitHub_Stars](https://img.shields.io/github/stars/unit8co/darts?style=social&color=white)](https://github.com/unit8co/darts/stargazers)  
   Apache-2.0 unified Python library for time-series forecasting and anomaly detection spanning ARIMA/Exponential Smoothing to LightGBM, TFT, N-BEATS, and probabilistic quantiles.
 
-- **[InvenTree (`inventree/InvenTree`)](https://github.com/inventree/InvenTree)** [![GitHub stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
+- **[InvenTree (`inventree/InvenTree`)](https://github.com/inventree/InvenTree)** [![GitHub_Stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
   MIT-licensed open-source inventory management system built with Python/Django for parts tracking, low-stock alerts, BOMs, and purchase-order replenishment.
 
-- **[Amazon Chronos (`amazon-science/chronos-forecasting`)](https://github.com/amazon-science/chronos-forecasting)** [![GitHub stars](https://img.shields.io/github/stars/amazon-science/chronos-forecasting?style=social&color=white)](https://github.com/amazon-science/chronos-forecasting/stargazers)  
+- **[Amazon Chronos (`amazon-science/chronos-forecasting`)](https://github.com/amazon-science/chronos-forecasting)** [![GitHub_Stars](https://img.shields.io/github/stars/amazon-science/chronos-forecasting?style=social&color=white)](https://github.com/amazon-science/chronos-forecasting/stargazers)  
   Apache-2.0 family of pretrained time-series foundation models delivering zero-shot probabilistic demand forecasts across diverse SKU histories without custom feature engineering.
 
-- **[GluonTS (`awslabs/gluonts`)](https://github.com/awslabs/gluonts)** [![GitHub stars](https://img.shields.io/github/stars/awslabs/gluonts?style=social&color=white)](https://github.com/awslabs/gluonts/stargazers)  
+- **[GluonTS (`awslabs/gluonts`)](https://github.com/awslabs/gluonts)** [![GitHub_Stars](https://img.shields.io/github/stars/awslabs/gluonts?style=social&color=white)](https://github.com/awslabs/gluonts/stargazers)  
   Apache-2.0 probabilistic time-series modeling toolkit built by AWS Labs featuring DeepAR, MQ-CNN, and Transformer-based demand forecasting architectures.
 
-- **[Nixtla StatsForecast (`Nixtla/statsforecast`)](https://github.com/Nixtla/statsforecast)** [![GitHub stars](https://img.shields.io/github/stars/Nixtla/statsforecast?style=social&color=white)](https://github.com/Nixtla/statsforecast/stargazers)  
+- **[Nixtla StatsForecast (`Nixtla/statsforecast`)](https://github.com/Nixtla/statsforecast)** [![GitHub_Stars](https://img.shields.io/github/stars/Nixtla/statsforecast?style=social&color=white)](https://github.com/Nixtla/statsforecast/stargazers)  
   Apache-2.0 blazingly fast statistical forecasting library implementing AutoARIMA, AutoETS, Croston/ADIDA/IMAPA (intermittent demand), and Theta models at million-SKU scale.
 
-- **[Nixtla NeuralForecast (`Nixtla/neuralforecast`)](https://github.com/Nixtla/neuralforecast)** [![GitHub stars](https://img.shields.io/github/stars/Nixtla/neuralforecast?style=social&color=white)](https://github.com/Nixtla/neuralforecast/stargazers)  
+- **[Nixtla NeuralForecast (`Nixtla/neuralforecast`)](https://github.com/Nixtla/neuralforecast)** [![GitHub_Stars](https://img.shields.io/github/stars/Nixtla/neuralforecast?style=social&color=white)](https://github.com/Nixtla/neuralforecast/stargazers)  
   Apache-2.0 scalable deep-learning forecasting suite featuring PatchTST, N-HiTS, TFT, and DeepAR models tailored for multi-SKU retail and supply-chain demand prediction.
 
-- **[Pyomo (`Pyomo/pyomo`)](https://github.com/Pyomo/pyomo)** [![GitHub stars](https://img.shields.io/github/stars/Pyomo/pyomo?style=social&color=white)](https://github.com/Pyomo/pyomo/stargazers)  
+- **[Pyomo (`Pyomo/pyomo`)](https://github.com/Pyomo/pyomo)** [![GitHub_Stars](https://img.shields.io/github/stars/Pyomo/pyomo?style=social&color=white)](https://github.com/Pyomo/pyomo/stargazers)  
   BSD-3-Clause Python algebraic modeling language for formulating and solving large-scale stochastic inventory optimization and supply-chain network design problems.
 
-- **[OpenBoxes (`openboxes/openboxes`)](https://github.com/openboxes/openboxes)** [![GitHub stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
+- **[OpenBoxes (`openboxes/openboxes`)](https://github.com/openboxes/openboxes)** [![GitHub_Stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
   EPL-1.0 open-source supply chain and inventory management system designed for healthcare and humanitarian logistics with lot/expiry tracking and stock-out forecasting.
 
-- **[supplychainpy (`KevinFasusi/supplychainpy`)](https://github.com/KevinFasusi/supplychainpy)** [![GitHub stars](https://img.shields.io/github/stars/KevinFasusi/supplychainpy?style=social&color=white)](https://github.com/KevinFasusi/supplychainpy/stargazers)  
+- **[supplychainpy (`KevinFasusi/supplychainpy`)](https://github.com/KevinFasusi/supplychainpy)** [![GitHub_Stars](https://img.shields.io/github/stars/KevinFasusi/supplychainpy?style=social&color=white)](https://github.com/KevinFasusi/supplychainpy/stargazers)  
   BSD-3-Clause Python library for supply-chain analysis, ABC-XYZ inventory classification, safety stock calculations, EOQ, and Monte Carlo demand simulation.
 
-- **[Stockpyl (`LarrySnyder/stockpyl`)](https://github.com/LarrySnyder/stockpyl)** [![GitHub stars](https://img.shields.io/github/stars/LarrySnyder/stockpyl?style=social&color=white)](https://github.com/LarrySnyder/stockpyl/stargazers)  
+- **[Stockpyl (`LarrySnyder/stockpyl`)](https://github.com/LarrySnyder/stockpyl)** [![GitHub_Stars](https://img.shields.io/github/stars/LarrySnyder/stockpyl?style=social&color=white)](https://github.com/LarrySnyder/stockpyl/stargazers)  
   GPL-3.0 Python library and discrete-event simulator dedicated to classic and Multi-Echelon Inventory Optimization (MEIO), EOQ, newsvendor, `(r, Q)`, and base-stock policies.
 
 ### 🛠️ Additional Strong Open-Source Options
@@ -143,3 +143,12 @@ Thank you for exploring **Awesome-Inventory-Optimization-Forecasting**! 🙏 If 
 - 📢 **Sharing** it with your supply-chain, data-science, and engineering peers
 
 ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Inventory-Optimization-Forecasting&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Inventory-Optimization-Forecasting_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Inventory-Optimization-Forecasting_growth.svg">
+  </picture>
+</a>
